@@ -2,6 +2,12 @@
 
 I am Sei Chao Chew. A Mechatronics Engineer who specializes in Robotics. I work on open-source robotics projects, from biped robots to dexterous hands.
 
+
+
+
+
+
+
 ## What I'm working on currently.
 
 - **[AmazingHand](https://github.com/pollen-robotics/AmazingHand)** — Currently working on this open-source, 8-DoF humanoid hand project for Reachy 2.
